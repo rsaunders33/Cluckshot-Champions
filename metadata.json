@@ -1,0 +1,5 @@
+{
+  "name": "Cluckshot Champions",
+  "description": "A 2D physics-based game where a cartoon chicken launches eggs from its rear across a farm-themed map into frying pans. The goal is to land the eggs accurately into the pans so they cook upon impact.",
+  "requestFramePermissions": []
+}
